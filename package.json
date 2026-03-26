@@ -1,0 +1,26 @@
+{
+  "name": "mcp-fiscal-fr",
+  "version": "0.1.0",
+  "description": "Serveur MCP pour interroger le droit fiscal français (CGI, Bofip)",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "dotenv": "^16.4.7",
+    "neverthrow": "^8.2.0",
+    "remeda": "^2.33.6",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}
